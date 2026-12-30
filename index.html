@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Judul & deskripsi ini dibaca Google, WhatsApp, dan LinkedIn sebelum JavaScript berjalan,
+       jadi harus ditulis langsung di sini. Teks lainnya ada di js/content.js. -->
+  <title>Sandra Viona | Human Resources</title>
+  <meta name="description" content="Management undergraduate focused on structured administration, clear communication, and reliable people coordination.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Sandra Viona | Human Resources">
+  <meta property="og:description" content="Management undergraduate focused on structured administration, clear communication, and reliable people coordination.">
+  <meta name="theme-color" content="#FAF7F4">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238C4E52'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' text-anchor='middle' fill='%23FAF7F4'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Latar dekoratif: bulatan warna, tekstur kertas, dan cahaya yang mengikuti kursor. -->
+  <div class="orbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <a class="skip-link" id="skip-link" href="#main"></a>
+
+  <header>
+    <div class="header-bar" id="header-bar">
+      <span class="progress" id="progress" aria-hidden="true"></span>
+      <a class="wordmark" id="wordmark" href="#home"></a>
+    </div>
+
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav-drawer">
+      <span class="menu-toggle__text" id="menu-toggle-text"></span>
+      <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+
+    <nav class="drawer" id="site-nav-drawer">
+      <ul class="drawer__list" id="nav-list"></ul>
+    </nav>
+    <div class="backdrop" id="backdrop"></div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero"></section>
+    <section id="about" class="section"></section>
+    <section id="experience" class="section"></section>
+    <section id="skills" class="section"></section>
+    <section id="education" class="section"></section>
+    <section id="projects" class="section"></section>
+    <section id="certifications" class="section"></section>
+    <section id="insights" class="section"></section>
+    <section id="contact" class="contact"></section>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <a class="to-top" id="to-top" href="#home">
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="to-top__track" cx="24" cy="24" r="22.5"/>
+      <circle class="to-top__ring" cx="24" cy="24" r="22.5" pathLength="1"/>
+      <path d="M24 31V17M18 23l6-6 6 6"/>
+    </svg>
+  </a>
+  <div class="toast" id="toast" role="status"></div>
+
+  <noscript>
+    <p class="noscript">Please enable JavaScript to view this page.</p>
+  </noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
